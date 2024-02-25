@@ -1,0 +1,450 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{4F2275A4-D037-36C2-83E9-973990AB5DF1}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <VcpkgEnabled>false</VcpkgEnabled>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>mygit</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="do_not_import_user.props" Condition="exists('do_not_import_user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">F:\MyDepository\mygit\mygit\build\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">mygit.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">mygit</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">F:\MyDepository\mygit\mygit\build\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">mygit.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">mygit</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">F:\MyDepository\mygit\mygit\build\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">mygit.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">mygit</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">F:\MyDepository\mygit\mygit\build\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">mygit.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">mygit</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</GenerateManifest>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>F:\MyDepository\mygit\mygit\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "D:/tools/vcpkg/installed/x64-windows-static/include" /external:I "D:/tools/vcpkg/installed/x64-windows/include"</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpplatest</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;OPENSSL_USE_STATIC_LIBS;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;OPENSSL_USE_STATIC_LIBS;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\MyDepository\mygit\mygit\include;D:\tools\vcpkg\installed\x64-windows-static\include;D:\tools\vcpkg\installed\x64-windows\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>F:\MyDepository\mygit\mygit\include;D:\tools\vcpkg\installed\x64-windows-static\include;D:\tools\vcpkg\installed\x64-windows\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file D:/tools/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary F:/MyDepository/mygit/mygit/build/Debug/mygit.exe -installedDir D:/tools/vcpkg/installed/x64-windows-static/debug/bin -OutVariable out
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>D:\tools\vcpkg\installed\x64-windows-static\debug\lib\libssl.lib;D:\tools\vcpkg\installed\x64-windows-static\debug\lib\libcrypto.lib;D:\tools\vcpkg\installed\x64-windows-static\debug\lib\zlibd.lib;crypt32.lib;ws2_32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>F:/MyDepository/mygit/mygit/build/Debug/mygit.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>F:/MyDepository/mygit/mygit/build/Debug/mygit.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>F:\MyDepository\mygit\mygit\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "D:/tools/vcpkg/installed/x64-windows-static/include" /external:I "D:/tools/vcpkg/installed/x64-windows/include"</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpplatest</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;OPENSSL_USE_STATIC_LIBS;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;OPENSSL_USE_STATIC_LIBS;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\MyDepository\mygit\mygit\include;D:\tools\vcpkg\installed\x64-windows-static\include;D:\tools\vcpkg\installed\x64-windows\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>F:\MyDepository\mygit\mygit\include;D:\tools\vcpkg\installed\x64-windows-static\include;D:\tools\vcpkg\installed\x64-windows\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file D:/tools/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary F:/MyDepository/mygit/mygit/build/Release/mygit.exe -installedDir D:/tools/vcpkg/installed/x64-windows-static/bin -OutVariable out
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>D:\tools\vcpkg\installed\x64-windows-static\lib\libssl.lib;D:\tools\vcpkg\installed\x64-windows-static\lib\libcrypto.lib;D:\tools\vcpkg\installed\x64-windows-static\lib\zlib.lib;crypt32.lib;ws2_32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>F:/MyDepository/mygit/mygit/build/Release/mygit.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>F:/MyDepository/mygit/mygit/build/Release/mygit.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>F:\MyDepository\mygit\mygit\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "D:/tools/vcpkg/installed/x64-windows-static/include" /external:I "D:/tools/vcpkg/installed/x64-windows/include"</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpplatest</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;OPENSSL_USE_STATIC_LIBS;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;OPENSSL_USE_STATIC_LIBS;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\MyDepository\mygit\mygit\include;D:\tools\vcpkg\installed\x64-windows-static\include;D:\tools\vcpkg\installed\x64-windows\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>F:\MyDepository\mygit\mygit\include;D:\tools\vcpkg\installed\x64-windows-static\include;D:\tools\vcpkg\installed\x64-windows\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file D:/tools/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary F:/MyDepository/mygit/mygit/build/MinSizeRel/mygit.exe -installedDir D:/tools/vcpkg/installed/x64-windows-static/bin -OutVariable out
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>D:\tools\vcpkg\installed\x64-windows-static\lib\libssl.lib;D:\tools\vcpkg\installed\x64-windows-static\lib\libcrypto.lib;D:\tools\vcpkg\installed\x64-windows-static\lib\zlib.lib;crypt32.lib;ws2_32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>F:/MyDepository/mygit/mygit/build/MinSizeRel/mygit.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>F:/MyDepository/mygit/mygit/build/MinSizeRel/mygit.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>F:\MyDepository\mygit\mygit\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "D:/tools/vcpkg/installed/x64-windows-static/include" /external:I "D:/tools/vcpkg/installed/x64-windows/include"</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpplatest</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;OPENSSL_USE_STATIC_LIBS;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;OPENSSL_USE_STATIC_LIBS;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\MyDepository\mygit\mygit\include;D:\tools\vcpkg\installed\x64-windows-static\include;D:\tools\vcpkg\installed\x64-windows\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>F:\MyDepository\mygit\mygit\include;D:\tools\vcpkg\installed\x64-windows-static\include;D:\tools\vcpkg\installed\x64-windows\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file D:/tools/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary F:/MyDepository/mygit/mygit/build/RelWithDebInfo/mygit.exe -installedDir D:/tools/vcpkg/installed/x64-windows-static/bin -OutVariable out
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>D:\tools\vcpkg\installed\x64-windows-static\lib\libssl.lib;D:\tools\vcpkg\installed\x64-windows-static\lib\libcrypto.lib;D:\tools\vcpkg\installed\x64-windows-static\lib\zlib.lib;crypt32.lib;ws2_32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>F:/MyDepository/mygit/mygit/build/RelWithDebInfo/mygit.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>F:/MyDepository/mygit/mygit/build/RelWithDebInfo/mygit.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="F:\MyDepository\mygit\mygit\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule F:/MyDepository/mygit/mygit/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+D:\tools\cmake4.2.1\bin\cmake.exe -SF:/MyDepository/mygit/mygit -BF:/MyDepository/mygit/mygit/build --check-stamp-file F:/MyDepository/mygit/mygit/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeCXXCompiler.cmake.in;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeCXXCompilerABI.cpp;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeCXXInformation.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeCommonLanguageInclude.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeCompilerIdDetection.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeDependentOption.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeDetermineCXXCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeDetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeDetermineCompilerABI.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeDetermineCompilerId.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeDetermineCompilerSupport.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeDetermineRCCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeDetermineSystem.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeFindBinUtils.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeGenericSystem.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeInitializeConfigs.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeLanguageInformation.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeParseImplicitIncludeInfo.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeParseImplicitLinkInfo.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeParseLibraryArchitecture.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeRCCompiler.cmake.in;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeRCInformation.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeSystem.cmake.in;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeSystemSpecificInformation.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeSystemSpecificInitialize.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeTestCXXCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeTestCompilerCommon.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeTestRCCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\ADSP-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\ARMCC-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\ARMClang-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\AppleClang-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Borland-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Clang-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Clang-DetermineCompilerInternal.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Compaq-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Cray-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\CrayClang-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Diab-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Embarcadero-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Fujitsu-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\FujitsuClang-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\GHS-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\GNU-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\HP-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\IAR-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\IBMCPP-CXX-DetermineVersionInternal.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\IBMClang-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Intel-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\IntelLLVM-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\LCC-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\MSVC-CXX.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\MSVC-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\MSVC.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\NVHPC-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\NVIDIA-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\OpenWatcom-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\OrangeC-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\PGI-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\PathScale-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Renesas-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\SCO-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\SunPro-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\TI-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\TIClang-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Tasking-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\VisualAge-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Watcom-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\XL-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\XLClang-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\zOS-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CompilerId\VS-10.vcxproj.in;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\FindOpenSSL.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\FindPackageHandleStandardArgs.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\FindPackageMessage.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\FindZLIB.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Internal\CMakeCXXLinkerInformation.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Internal\CMakeCommonLinkerInformation.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Internal\CMakeDetermineLinkerId.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Internal\CMakeInspectCXXLinker.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Internal\FeatureTesting.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Linker\MSVC-CXX.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Linker\MSVC.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Platform\Windows-Determine-CXX.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Platform\Windows-Initialize.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Platform\Windows-MSVC-CXX.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Platform\Windows-MSVC.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Platform\Windows.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Platform\WindowsPaths.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\SelectLibraryConfigurations.cmake;D:\tools\vcpkg\installed\x64-windows-static\share\openssl\vcpkg-cmake-wrapper.cmake;D:\tools\vcpkg\installed\x64-windows-static\share\zlib\vcpkg-cmake-wrapper.cmake;D:\tools\vcpkg\installed\x64-windows\share\cxxopts\cxxopts-config-version.cmake;D:\tools\vcpkg\installed\x64-windows\share\cxxopts\cxxopts-config.cmake;D:\tools\vcpkg\installed\x64-windows\share\cxxopts\cxxopts-targets.cmake;D:\tools\vcpkg\scripts\buildsystems\vcpkg.cmake;F:\MyDepository\mygit\mygit\build\CMakeFiles\4.2.1\CMakeCXXCompiler.cmake;F:\MyDepository\mygit\mygit\build\CMakeFiles\4.2.1\CMakeRCCompiler.cmake;F:\MyDepository\mygit\mygit\build\CMakeFiles\4.2.1\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">F:\MyDepository\mygit\mygit\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule F:/MyDepository/mygit/mygit/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+D:\tools\cmake4.2.1\bin\cmake.exe -SF:/MyDepository/mygit/mygit -BF:/MyDepository/mygit/mygit/build --check-stamp-file F:/MyDepository/mygit/mygit/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeCXXCompiler.cmake.in;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeCXXCompilerABI.cpp;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeCXXInformation.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeCommonLanguageInclude.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeCompilerIdDetection.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeDependentOption.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeDetermineCXXCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeDetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeDetermineCompilerABI.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeDetermineCompilerId.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeDetermineCompilerSupport.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeDetermineRCCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeDetermineSystem.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeFindBinUtils.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeGenericSystem.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeInitializeConfigs.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeLanguageInformation.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeParseImplicitIncludeInfo.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeParseImplicitLinkInfo.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeParseLibraryArchitecture.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeRCCompiler.cmake.in;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeRCInformation.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeSystem.cmake.in;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeSystemSpecificInformation.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeSystemSpecificInitialize.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeTestCXXCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeTestCompilerCommon.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeTestRCCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\ADSP-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\ARMCC-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\ARMClang-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\AppleClang-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Borland-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Clang-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Clang-DetermineCompilerInternal.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Compaq-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Cray-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\CrayClang-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Diab-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Embarcadero-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Fujitsu-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\FujitsuClang-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\GHS-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\GNU-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\HP-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\IAR-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\IBMCPP-CXX-DetermineVersionInternal.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\IBMClang-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Intel-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\IntelLLVM-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\LCC-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\MSVC-CXX.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\MSVC-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\MSVC.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\NVHPC-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\NVIDIA-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\OpenWatcom-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\OrangeC-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\PGI-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\PathScale-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Renesas-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\SCO-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\SunPro-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\TI-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\TIClang-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Tasking-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\VisualAge-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Watcom-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\XL-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\XLClang-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\zOS-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CompilerId\VS-10.vcxproj.in;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\FindOpenSSL.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\FindPackageHandleStandardArgs.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\FindPackageMessage.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\FindZLIB.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Internal\CMakeCXXLinkerInformation.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Internal\CMakeCommonLinkerInformation.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Internal\CMakeDetermineLinkerId.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Internal\CMakeInspectCXXLinker.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Internal\FeatureTesting.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Linker\MSVC-CXX.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Linker\MSVC.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Platform\Windows-Determine-CXX.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Platform\Windows-Initialize.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Platform\Windows-MSVC-CXX.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Platform\Windows-MSVC.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Platform\Windows.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Platform\WindowsPaths.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\SelectLibraryConfigurations.cmake;D:\tools\vcpkg\installed\x64-windows-static\share\openssl\vcpkg-cmake-wrapper.cmake;D:\tools\vcpkg\installed\x64-windows-static\share\zlib\vcpkg-cmake-wrapper.cmake;D:\tools\vcpkg\installed\x64-windows\share\cxxopts\cxxopts-config-version.cmake;D:\tools\vcpkg\installed\x64-windows\share\cxxopts\cxxopts-config.cmake;D:\tools\vcpkg\installed\x64-windows\share\cxxopts\cxxopts-targets.cmake;D:\tools\vcpkg\scripts\buildsystems\vcpkg.cmake;F:\MyDepository\mygit\mygit\build\CMakeFiles\4.2.1\CMakeCXXCompiler.cmake;F:\MyDepository\mygit\mygit\build\CMakeFiles\4.2.1\CMakeRCCompiler.cmake;F:\MyDepository\mygit\mygit\build\CMakeFiles\4.2.1\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">F:\MyDepository\mygit\mygit\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule F:/MyDepository/mygit/mygit/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+D:\tools\cmake4.2.1\bin\cmake.exe -SF:/MyDepository/mygit/mygit -BF:/MyDepository/mygit/mygit/build --check-stamp-file F:/MyDepository/mygit/mygit/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeCXXCompiler.cmake.in;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeCXXCompilerABI.cpp;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeCXXInformation.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeCommonLanguageInclude.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeCompilerIdDetection.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeDependentOption.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeDetermineCXXCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeDetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeDetermineCompilerABI.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeDetermineCompilerId.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeDetermineCompilerSupport.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeDetermineRCCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeDetermineSystem.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeFindBinUtils.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeGenericSystem.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeInitializeConfigs.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeLanguageInformation.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeParseImplicitIncludeInfo.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeParseImplicitLinkInfo.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeParseLibraryArchitecture.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeRCCompiler.cmake.in;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeRCInformation.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeSystem.cmake.in;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeSystemSpecificInformation.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeSystemSpecificInitialize.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeTestCXXCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeTestCompilerCommon.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeTestRCCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\ADSP-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\ARMCC-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\ARMClang-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\AppleClang-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Borland-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Clang-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Clang-DetermineCompilerInternal.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Compaq-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Cray-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\CrayClang-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Diab-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Embarcadero-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Fujitsu-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\FujitsuClang-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\GHS-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\GNU-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\HP-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\IAR-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\IBMCPP-CXX-DetermineVersionInternal.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\IBMClang-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Intel-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\IntelLLVM-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\LCC-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\MSVC-CXX.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\MSVC-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\MSVC.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\NVHPC-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\NVIDIA-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\OpenWatcom-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\OrangeC-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\PGI-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\PathScale-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Renesas-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\SCO-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\SunPro-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\TI-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\TIClang-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Tasking-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\VisualAge-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Watcom-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\XL-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\XLClang-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\zOS-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CompilerId\VS-10.vcxproj.in;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\FindOpenSSL.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\FindPackageHandleStandardArgs.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\FindPackageMessage.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\FindZLIB.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Internal\CMakeCXXLinkerInformation.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Internal\CMakeCommonLinkerInformation.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Internal\CMakeDetermineLinkerId.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Internal\CMakeInspectCXXLinker.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Internal\FeatureTesting.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Linker\MSVC-CXX.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Linker\MSVC.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Platform\Windows-Determine-CXX.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Platform\Windows-Initialize.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Platform\Windows-MSVC-CXX.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Platform\Windows-MSVC.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Platform\Windows.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Platform\WindowsPaths.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\SelectLibraryConfigurations.cmake;D:\tools\vcpkg\installed\x64-windows-static\share\openssl\vcpkg-cmake-wrapper.cmake;D:\tools\vcpkg\installed\x64-windows-static\share\zlib\vcpkg-cmake-wrapper.cmake;D:\tools\vcpkg\installed\x64-windows\share\cxxopts\cxxopts-config-version.cmake;D:\tools\vcpkg\installed\x64-windows\share\cxxopts\cxxopts-config.cmake;D:\tools\vcpkg\installed\x64-windows\share\cxxopts\cxxopts-targets.cmake;D:\tools\vcpkg\scripts\buildsystems\vcpkg.cmake;F:\MyDepository\mygit\mygit\build\CMakeFiles\4.2.1\CMakeCXXCompiler.cmake;F:\MyDepository\mygit\mygit\build\CMakeFiles\4.2.1\CMakeRCCompiler.cmake;F:\MyDepository\mygit\mygit\build\CMakeFiles\4.2.1\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">F:\MyDepository\mygit\mygit\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule F:/MyDepository/mygit/mygit/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+D:\tools\cmake4.2.1\bin\cmake.exe -SF:/MyDepository/mygit/mygit -BF:/MyDepository/mygit/mygit/build --check-stamp-file F:/MyDepository/mygit/mygit/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeCXXCompiler.cmake.in;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeCXXCompilerABI.cpp;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeCXXInformation.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeCommonLanguageInclude.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeCompilerIdDetection.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeDependentOption.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeDetermineCXXCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeDetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeDetermineCompilerABI.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeDetermineCompilerId.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeDetermineCompilerSupport.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeDetermineRCCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeDetermineSystem.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeFindBinUtils.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeGenericSystem.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeInitializeConfigs.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeLanguageInformation.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeParseImplicitIncludeInfo.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeParseImplicitLinkInfo.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeParseLibraryArchitecture.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeRCCompiler.cmake.in;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeRCInformation.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeSystem.cmake.in;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeSystemSpecificInformation.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeSystemSpecificInitialize.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeTestCXXCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeTestCompilerCommon.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CMakeTestRCCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\ADSP-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\ARMCC-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\ARMClang-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\AppleClang-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Borland-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Clang-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Clang-DetermineCompilerInternal.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Compaq-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Cray-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\CrayClang-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Diab-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Embarcadero-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Fujitsu-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\FujitsuClang-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\GHS-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\GNU-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\HP-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\IAR-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\IBMCPP-CXX-DetermineVersionInternal.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\IBMClang-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Intel-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\IntelLLVM-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\LCC-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\MSVC-CXX.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\MSVC-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\MSVC.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\NVHPC-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\NVIDIA-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\OpenWatcom-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\OrangeC-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\PGI-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\PathScale-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Renesas-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\SCO-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\SunPro-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\TI-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\TIClang-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Tasking-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\VisualAge-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\Watcom-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\XL-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\XLClang-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Compiler\zOS-CXX-DetermineCompiler.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\CompilerId\VS-10.vcxproj.in;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\FindOpenSSL.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\FindPackageHandleStandardArgs.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\FindPackageMessage.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\FindZLIB.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Internal\CMakeCXXLinkerInformation.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Internal\CMakeCommonLinkerInformation.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Internal\CMakeDetermineLinkerId.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Internal\CMakeInspectCXXLinker.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Internal\FeatureTesting.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Linker\MSVC-CXX.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Linker\MSVC.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Platform\Windows-Determine-CXX.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Platform\Windows-Initialize.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Platform\Windows-MSVC-CXX.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Platform\Windows-MSVC.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Platform\Windows.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\Platform\WindowsPaths.cmake;D:\tools\cmake4.2.1\share\cmake-4.2\Modules\SelectLibraryConfigurations.cmake;D:\tools\vcpkg\installed\x64-windows-static\share\openssl\vcpkg-cmake-wrapper.cmake;D:\tools\vcpkg\installed\x64-windows-static\share\zlib\vcpkg-cmake-wrapper.cmake;D:\tools\vcpkg\installed\x64-windows\share\cxxopts\cxxopts-config-version.cmake;D:\tools\vcpkg\installed\x64-windows\share\cxxopts\cxxopts-config.cmake;D:\tools\vcpkg\installed\x64-windows\share\cxxopts\cxxopts-targets.cmake;D:\tools\vcpkg\scripts\buildsystems\vcpkg.cmake;F:\MyDepository\mygit\mygit\build\CMakeFiles\4.2.1\CMakeCXXCompiler.cmake;F:\MyDepository\mygit\mygit\build\CMakeFiles\4.2.1\CMakeRCCompiler.cmake;F:\MyDepository\mygit\mygit\build\CMakeFiles\4.2.1\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">F:\MyDepository\mygit\mygit\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="F:\MyDepository\mygit\mygit\main.cpp" />
+    <ClCompile Include="F:\MyDepository\mygit\mygit\src\core\add.cpp" />
+    <ClCompile Include="F:\MyDepository\mygit\mygit\src\core\commit.cpp" />
+    <ClCompile Include="F:\MyDepository\mygit\mygit\src\core\status.cpp" />
+    <ClCompile Include="F:\MyDepository\mygit\mygit\src\cli\init.cpp" />
+    <ClCompile Include="F:\MyDepository\mygit\mygit\src\cli\branch.cpp" />
+    <ClCompile Include="F:\MyDepository\mygit\mygit\src\cli\merge.cpp" />
+    <ClCompile Include="F:\MyDepository\mygit\mygit\src\cli\log.cpp" />
+    <ClCompile Include="F:\MyDepository\mygit\mygit\src\storage\object_manager.cpp" />
+    <ClCompile Include="F:\MyDepository\mygit\mygit\src\storage\file_manager.cpp" />
+    <ClCompile Include="F:\MyDepository\mygit\mygit\src\storage\hash_manager.cpp" />
+    <ClCompile Include="F:\MyDepository\mygit\mygit\src\utils\logger.cpp" />
+    <ClCompile Include="F:\MyDepository\mygit\mygit\src\utils\config_parser.cpp" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="F:\MyDepository\mygit\mygit\build\ZERO_CHECK.vcxproj">
+      <Project>{E6ECA2D9-4DA8-34F1-98B5-F32515640EDE}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

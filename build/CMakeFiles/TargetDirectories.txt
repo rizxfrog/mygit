@@ -1,0 +1,3 @@
+F:/MyDepository/mygit/mygit/build/CMakeFiles/mygit.dir
+F:/MyDepository/mygit/mygit/build/CMakeFiles/ALL_BUILD.dir
+F:/MyDepository/mygit/mygit/build/CMakeFiles/ZERO_CHECK.dir
